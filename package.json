@@ -1,7 +1,7 @@
 {
 	"name": "@firecrawl/pi-firecrawl",
 	"version": "0.1.0",
-	"description": "Official Firecrawl extension for the Pi coding agent — scrape, crawl, map, search, batch scrape, and extract from any URL.",
+	"description": "Firecrawl extension for the Pi coding agent. Scrape, crawl, map, search and batch scrape any URL.",
 	"type": "module",
 	"license": "MIT",
 	"homepage": "https://www.firecrawl.dev",
