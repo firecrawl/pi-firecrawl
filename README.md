@@ -1,8 +1,10 @@
-# 🔥 pi-firecrawl — Official Firecrawl extension for the Pi coding agent
+# pi-firecrawl. Firecrawl extension for the Pi coding agent
 
 [![npm](https://img.shields.io/npm/v/@firecrawl/pi-firecrawl)](https://www.npmjs.com/package/@firecrawl/pi-firecrawl) [![Pi extension](https://img.shields.io/badge/Pi-extension-blue)](https://pi.dev) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
 
-`@firecrawl/pi-firecrawl` is the **official** [Pi coding agent](https://pi.dev) extension from [Firecrawl](https://www.firecrawl.dev). It gives your agent native tools for scraping, crawling, mapping, searching, batch scraping, and structured extraction — all backed by the maintained [`@mendable/firecrawl-js`](https://www.npmjs.com/package/@mendable/firecrawl-js) SDK, so new endpoints land here without re-implementing the API by hand.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one account and one key, and it works in the tools you already use.
+
+`@firecrawl/pi-firecrawl` is the [Firecrawl](https://www.firecrawl.dev) extension for the [Pi coding agent](https://pi.dev). It gives your agent tools for scraping, crawling, mapping, searching and batch scraping. It's built on the maintained [`@mendable/firecrawl-js`](https://www.npmjs.com/package/@mendable/firecrawl-js) SDK, so new endpoints land here without re-implementing the API by hand.
 
 ## ✨ Features
 
@@ -13,7 +15,7 @@
 - 📚 **Batch scrape** across many URLs in a single job.
 - 🧩 **Structured extraction** via JSON Schema.
 - 🔒 Never logs or displays your API key.
-- ⚡ Powered by the SDK — supports JS rendering, anti-bot bypass, PDFs, screenshots, actions, and proxy modes.
+- ⚡ Powered by the SDK. Handles JavaScript rendering, retries and dynamic pages for you, plus PDFs, screenshots and actions.
 
 ## 📦 Install
 
@@ -166,14 +168,14 @@ pi-firecrawl/
 └── package.json
 ```
 
-The extension ships as TypeScript source. Pi loads it via [jiti](https://github.com/unjs/jiti) — no build step required.
+The extension ships as TypeScript source. Pi loads it via [jiti](https://github.com/unjs/jiti), with no build step required.
 
 ## 🔗 Related
 
-- [Firecrawl](https://www.firecrawl.dev) — the web data API powering this extension.
-- [`@mendable/firecrawl-js`](https://www.npmjs.com/package/@mendable/firecrawl-js) — official JavaScript / TypeScript SDK.
-- [Pi coding agent](https://pi.dev) — the agent runtime that loads this extension.
-- [Firecrawl on GitHub](https://github.com/firecrawl/firecrawl) — open-source engine.
+- [Firecrawl](https://www.firecrawl.dev). Knowledge infrastructure to make your agents smarter.
+- [`@mendable/firecrawl-js`](https://www.npmjs.com/package/@mendable/firecrawl-js). Firecrawl's JavaScript and TypeScript SDK.
+- [Pi coding agent](https://pi.dev). The agent runtime that loads this extension.
+- [Firecrawl on GitHub](https://github.com/firecrawl/firecrawl). The open source core.
 
 ## 🤝 Contributing
 
